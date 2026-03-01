@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #09090b;
+    color: #e4e4e7;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 40px;
+    color: #fafafa;
+    font-weight: bold;
+}
+
+span {
+    color: #22c55e;
+}
+
+p {
+    color: #71717a;
+    margin: 10px;
+}
+
+textarea {
+    resize: none;
+    width: 100%;
+    max-width: 640px;
+    padding: 16px;
+    border: 1px solid #27272a;
+    border-radius: 10px;
+    background: #141419;
+    color: #fafafa;
+    outline: none;
+    margin-top: 20px;
+}
+
+button.button {
+    width: 100%;
+    max-width: 640px;
+    background: #22c55e;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* --- ÁREA DO CÓDIGO --- */
+.container-codigo {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    margin-top: 10px;
+}
+
+.bloco-codigo {
+    background-color: #18181b;
+    color: #34d399;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #27272a;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    white-space: pre-wrap;
+    max-height: 300px; /* Limita o tamanho */
+    overflow-y: auto;  /* Adiciona scroll se for grande */
+}
+
+/* Botão de copiar flutuante no canto superior direito */
+.botao-copiar-flutuante {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #27272a;
+    color: #fff;
+    border: 1px solid #3f3f46;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.2s;
+}
+
+.botao-copiar-flutuante:hover {
+    background: #3f3f46;
+}
+
+/* --- ÁREA DO PREVIEW --- */
+.resultado-codigo {
+    width: 100%;
+    max-width: 640px;
+    height: 400px;
+    border: 2px solid #27272a;
+    border-radius: 12px;
+    background-color: #f4f4f5; /* Fundo claro para o preview aparecer bem */
+    margin-top: 20px;
+}
