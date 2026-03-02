@@ -5,7 +5,7 @@ let blocoCodigo = document.querySelector(".bloco-codigo") // Sua tag <p>
 let preview = document.querySelector(".resultado-codigo") // Seu <iframe>
 
 let endereco = "https://api.groq.com/openai/v1/chat/completions"
-let chave = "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"
+let chave = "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"
 
 async function gerarCodigo() {
     let textoUsuario = inputTexto.value
